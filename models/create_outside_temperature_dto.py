@@ -21,8 +21,7 @@ class CreateOutsideTemperatureDto(BaseModel):
     type: Literal["temperature"]
     # Måste vara "outside"
     location: Literal["outside"]
-    # Värdet måste vara mellan -100 och 100.
-    value: float = Field(ge=-100, le=100)
+    value: float
     # Endast "°C" accepteras.
     unit: Literal["°C"]
     # Måste vara ett giltigt datum och tid
@@ -36,4 +35,5 @@ class CreateOutsideTemperatureDto(BaseModel):
             raise ValueError("Timestamp must include timezone information.")
         return value
 
-    
+# Till skillnad från min C#-lösning har jag tagit bort begränsningen som kräver att temperaturvärdet ska ligga mellan -100 och 100. 
+# Detta eftersom något sådant intervall inte är ett krav för utomhustemperatur. 
