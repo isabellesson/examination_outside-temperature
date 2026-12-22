@@ -1,4 +1,4 @@
-# Importerar BaseModel för att skapa modeller och validera inkommande data.
+# BaseModel = skapar modeller och validera inkommande data.
 from pydantic import BaseModel
 
 # Importerar datetime för att hantera datum och tid.
