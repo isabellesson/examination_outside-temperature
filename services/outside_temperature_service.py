@@ -26,7 +26,7 @@ class OutsideTemperatureService:
         if temperature_dto.location != "outside":
             return CreateOutsideTemperatureResult(status=ResultStatusHttp.Invalid)   
 
-        if temperature_dto.unit != "C":
+        if temperature_dto.unit != "°C":
             return CreateOutsideTemperatureResult(status=ResultStatusHttp.Invalid)
 
         timestamp = temperature_dto.timestamp
@@ -45,7 +45,7 @@ class OutsideTemperatureService:
 
         self._repository.add_temperature(outside_temperature_model)
 
-        return CreateOutsideTemperatureResult(status=ResultStatusHttp.Created, type = outside_temperature_model)
+        return CreateOutsideTemperatureResult(status=ResultStatusHttp.Created, temperature = outside_temperature_model)
 
     def get_latest_temperature(self) -> OutsideTemperatureModel | None:
         return self._repository.get_latest_temperature()
