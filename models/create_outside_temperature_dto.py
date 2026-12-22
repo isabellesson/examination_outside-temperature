@@ -36,4 +36,4 @@ class CreateOutsideTemperatureDto(BaseModel):
         return value
 
 # Till skillnad från min C#-lösning har jag tagit bort begränsningen som kräver att temperaturvärdet ska ligga mellan -100 och 100. 
-# Detta eftersom något sådant intervall inte är ett krav för utomhustemperatur. 
+# Detta eftersom något intervall inte är ett krav för utomhustemperatur. 
