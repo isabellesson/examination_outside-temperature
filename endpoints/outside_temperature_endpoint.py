@@ -44,6 +44,9 @@ def get_all_temperatures():
         
     return temperatures
 
+
+# För get_latest_temperature och get_all_temperatures har jag lagt till HTTPException med statuskod 404 (Not Found).
+# Den hanteringen saknades i min C#-implementation.
    
                             
 
