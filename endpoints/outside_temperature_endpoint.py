@@ -1,7 +1,6 @@
 from models.create_outside_temperature_dto import CreateOutsideTemperatureDto
 from models.result_status_http import ResultStatusHttp
 from repositories.outside_temperature_repository import OutsideTemperatureRepository
-from services import outside_temperature_service
 from services.outside_temperature_service import OutsideTemperatureService
 
 from fastapi import APIRouter, HTTPException, status
@@ -34,6 +33,18 @@ def get_latest_temperature():
         detail="No outside temperature data available")
 
     return temperature
+
+@router.get("")
+def get_all_temperatures():
+    temperatures = service.get_all_temperature()
+
+    if not temperatures:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND,
+        detail="No outside temperature data available")
+        
+    return temperatures
+
+   
                             
 
 
