@@ -36,7 +36,7 @@ def get_latest_temperature():
 
 @router.get("")
 def get_all_temperatures():
-    temperatures = service.get_all_temperature()
+    temperatures = service.get_all_temperatures()
 
     if not temperatures:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND,
