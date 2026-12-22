@@ -9,7 +9,7 @@ from fastapi import APIRouter, HTTPException, status
 repository = OutsideTemperatureRepository()
 service = OutsideTemperatureService(repository)
 
-router = APIRouter(prefix="/outside-temperature", tags=["Outside Temperature"])
+router = APIRouter()
 
 def get_outside_temperature_service() -> OutsideTemperatureService:
     return service
