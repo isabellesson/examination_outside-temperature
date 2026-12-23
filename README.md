@@ -2,6 +2,7 @@
 
 ## Beskrivning
 Detta projekt är ett REST API utvecklat i Python med FastAPI för hantering av utomhustemperaturmätningar. API:et tar emot, validerar och sparar temperaturdata samt möjliggör hämtning av både den senaste mätningen och samtliga sparade mätningar.
+
 API:et är en del av en lösning där ClimateRelay skickar temperaturmätningar till API:et via HTTP POST-anrop.
 
 ## Ansvarsområde
